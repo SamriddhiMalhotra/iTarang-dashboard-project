@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iTarang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+    
+  </head>
+  <body>
+    <div class="container">
+      <!----------aside section starts----------->
+
+      <aside>
+        <div class="top">
+          <div class="logo">
+            <h2 class="iTarang">iTarang</h2>
+          </div>
+          <button class="close" id="close_btn">
+            <img src="icons/close.svg" class="icon-sidebar" />
+          </button>
+        </div>
+
+        <!-------------end top-------------------->
+
+        <div class="sidebar">
+          <a href="#">
+            <img src="icons/grid.svg" class="icon-sidebar" />
+            <h3>Dashboard</h3>
+          </a>
+
+          <a href="#">
+            <img src="icons/mail.svg" class="icon-sidebar" />
+            <h3>mail</h3>
+          </a>
+
+          <a href="#">
+            <img src="icons/settings.svg" class="icon-sidebar" />
+            <h3>settings</h3>
+          </a>
+
+          <a href="#">
+            <img src="icons/customer-care.svg" class="icon-sidebar" />
+            <h3>Customer Care</h3>
+          </a>
+
+          <a href="#">
+            <img src="icons/logout.svg" class="icon-sidebar" />
+            <h3>Logout</h3>
+          </a>
+        </div>
+      </aside>
+      <!--------------aisde section ends---------->
+
+      <!--------------main section starts---------->
+
+      <main>
+        <h1>Dashboard</h1>
+
+        <div class="upside">
+          <div class="date">
+            <input type="date" />
+            <small id="lastUpdated" class="last-updated">Last 24 hours</small>
+          </div>
+
+      <!-----upside right section starts--------->
+          <div class="right">
+            <div class="top">
+              <button id="menu_bar">
+                <img src="icons/menu-2.svg" alt="menu" />
+              </button>
+              <div class="theme-toggler">
+                <img
+                  class="active"
+                  src="icons/brightness-up.svg"
+                  alt="light-mode"
+                />
+                <img src="icons/moon.svg" alt="dark-mode" />
+              </div>
+              <div class="profile">
+                <div class="info">
+                  <p><b>Radhika</b></p>
+                  <p>Admin</p>
+                  <small class="text-muted"></small>
+                </div>
+                <div class="profile-photo">
+                  <img src="icons/user.svg" alt="profile-photo" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-------upside right section ends---------->
+
+        <div class="insights">
+          <!-----------status cards start------>
+          <div class="status">
+            <img class="icon-status" src="icons/battery-3.svg" alt="soc" />
+            <div class="middle">
+              <div class="left">
+                <h1>SOC</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="soc"></div>
+              </div>
+            </div>
+          </div>
+
+          <!---------status cards end------------>
+
+          <!-----------status cards start------>
+          <div class="status">
+            <img
+              class="icon-status"
+              src="icons/activity-heartbeat.svg"
+              alt="soh"
+            />
+            <div class="middle">
+              <div class="left">
+                <h1>SOH</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="soh"></div>
+              </div>
+            </div>
+          </div>
+          <!---------status cards end------------>
+
+          <!-----------status cards start------>
+          <div class="status">
+            <img
+              class="icon-status"
+              src="icons/zap-stroke-rounded.svg"
+              alt="voltage"
+            />
+            <div class="middle">
+              <div class="left">
+                <h1>VOLTAGE</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="voltage"></div>
+              </div>
+            </div>
+          </div>
+          <!---------status cards end------------>
+
+          <!-----------status cards start------>
+          <div class="status">
+            <img class="icon-status" src="icons/power.svg" alt="current" />
+            <div class="middle">
+              <div class="left">
+                <h1>CURRENT</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="current"></div>
+              </div>
+            </div>
+          </div>
+          <!---------status cards end------------>
+
+          <!-----------status cards start------>
+          <div class="status">
+            <img
+              class="icon-status"
+              src="icons/thermometer.svg"
+              alt="temperature"
+            />
+            <div class="middle">
+              <div class="left">
+                <h1>TEMPERATURE</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="temp"></div>
+              </div>
+            </div>
+          </div>
+          <!---------status cards end------------>
+
+          <!-----------status cards start------>
+          <div class="status">
+            <img
+              class="icon-status"
+              src="icons/refresh.svg"
+              alt="charge-cycles"
+            />
+            <div class="middle">
+              <div class="left">
+                <h1>CHARGE CYCLES</h1>
+              </div>
+              <div class="progress">
+                <svg>
+                  <circle r="30" cy="40" cx="40"></circle>
+                </svg>
+                <div class="number" id="cycles">100%</div>
+              </div>
+            </div>
+          </div>
+          <!---------status cards end------------>
+        </div>
+        <!------end insights------------>
+
+        <!----------charts start-------------------->
+        <div class="charts">
+          <div class="chart-box">
+            <h3>SOC vs Time</h3>
+            <canvas id="socChart"></canvas>
+          </div>
+
+          <div class="chart-box">
+            <h3>Voltage vs Time</h3>
+            <canvas id="voltageChart"></canvas>
+          </div>
+        </div>
+      </main>
+
+      <!----------charts ends----------------------->
+
+      <!-------main section ends------------->
+    </div>
+  </body>
+  </body>
+</body>
+</html>
+</html>
